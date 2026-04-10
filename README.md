@@ -49,7 +49,7 @@ O projeto foi desenvolvido seguindo o conceito de **Mobile First**, garantindo:
 │── index.html
 │── style.css
 │── script.js
-│── /assets
+│── /Images
 ```
 
 ## 📸 Preview
@@ -61,16 +61,16 @@ O projeto foi desenvolvido seguindo o conceito de **Mobile First**, garantindo:
 1. Clone este repositório:
 
 ```
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/Alexandre12424/Lagepage-Starbucks.git
 ```
 
 2. Acesse a pasta do projeto:
 
 ```
-cd seu-repositorio
+cd Lagepage-Starbucks
 ```
 
-3. Abra o arquivo `index.html` no navegador.
+3. Use o live server no arquivo `index.html`
 
 ## 📚 Aprendizados
 
@@ -78,7 +78,7 @@ Durante o desenvolvimento deste projeto, foi possível aprender:
 
 * Estruturação de páginas web modernas
 * Técnicas de responsividade
-* Manipulação básica do DOM com JavaScript
+* Manipulação básica com JavaScript
 * Organização de código front-end
 
 ## 📌 Melhorias Futuras
