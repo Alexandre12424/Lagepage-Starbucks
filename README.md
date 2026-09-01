@@ -42,36 +42,6 @@ O projeto foi desenvolvido seguindo o conceito de **Mobile First**, garantindo:
 * Troca de conteúdo dinâmica com JavaScript
 * Design responsivo para diferentes telas
 
-## 📂 Estrutura do Projeto
-
-```
-/project-root
-│── index.html
-│── style.css
-│── script.js
-│── /Images
-```
-
-## 📸 Preview
-
-*(Adicione aqui um print ou GIF do projeto)*
-
-## ▶️ Como Executar
-
-1. Clone este repositório:
-
-```
-git clone https://github.com/Alexandre12424/Lagepage-Starbucks.git
-```
-
-2. Acesse a pasta do projeto:
-
-```
-cd Lagepage-Starbucks
-```
-
-3. Use o live server no arquivo `index.html`
-
 ## 📚 Aprendizados
 
 Durante o desenvolvimento deste projeto, foi possível aprender:
@@ -80,22 +50,3 @@ Durante o desenvolvimento deste projeto, foi possível aprender:
 * Técnicas de responsividade
 * Manipulação básica com JavaScript
 * Organização de código front-end
-
-## 📌 Melhorias Futuras
-
-* Adicionar animações mais avançadas
-* Implementar modo escuro
-* Melhorar acessibilidade (A11y)
-* Otimização de performance
-
-## 🤝 Contribuição
-
-Este é um projeto pessoal, mas sugestões são sempre bem-vindas!
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT.
-
----
-
-Desenvolvido com 💚 para fins de aprendizado.
